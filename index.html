@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10172a">
+<title>Coding Academy</title>
+<style>
+:root{--bg:#0b1020;--panel:#151e33;--panel2:#1d2942;--text:#eef3ff;--muted:#a8b5d1;--accent:#8b7cff;--cyan:#43d9d0;--line:#2a3855}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1020,#121b34);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{padding:22px 18px 16px;background:linear-gradient(120deg,#29215c,#123b58);border-bottom:1px solid #344263}
+.wrap{max-width:1000px;margin:auto;padding:0 16px}h1{font-size:clamp(25px,5vw,38px);margin:0 0 5px}header p{color:#d4dcf5;margin:0}.tag{display:inline-block;padding:4px 10px;border:1px solid #8791c7;border-radius:99px;font-size:12px;margin-bottom:12px}
+nav{display:flex;gap:8px;overflow:auto;padding:13px 0;position:sticky;top:0;background:#0b1020ee;backdrop-filter:blur(12px);z-index:5}
+button,.btn{border:0;border-radius:11px;padding:10px 14px;background:var(--panel2);color:var(--text);font-weight:650;cursor:pointer;white-space:nowrap}
+button.active,.primary{background:linear-gradient(120deg,#7868f5,#3c9fe2);color:white}
+main{padding:18px 0 40px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:17px;margin-bottom:14px}
+.card h2,.card h3{margin:0 0 8px}.muted{color:var(--muted)}.big{font-size:28px;font-weight:800}.bar{height:9px;background:#26334e;border-radius:20px;overflow:hidden;margin:10px 0}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--cyan));width:0}
+.lesson{border:1px solid var(--line);border-radius:13px;padding:13px;margin:10px 0;background:#111a2e}.lesson h3{margin:0 0 5px}.lesson button{margin-top:8px}.code{white-space:pre-wrap;overflow:auto;background:#080d19;border:1px solid #26334e;border-radius:10px;padding:13px;color:#b8f5e8;font:13px/1.55 ui-monospace,monospace}
+a{color:#8edcff}input[type=radio]{accent-color:var(--accent)}.question{padding:12px 0;border-bottom:1px solid var(--line)}.hide{display:none}.pill{font-size:12px;color:#b8c5e4;background:#26334e;border-radius:20px;padding:3px 8px}
+footer{text-align:center;color:var(--muted);padding:22px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tag">BELAJAR DARI NOL • BAHASA INDONESIA</span>
+<h1>🚀 Coding Academy</h1>
+<p>Belajar pemrograman sedikit demi sedikit, sampai bisa membuat website dan aplikasi.</p>
+</div></header>
+<div class="wrap">
+<nav>
+<button class="active" data-tab="home">Beranda</button><button data-tab="roadmap">Roadmap</button><button data-tab="materi">Materi</button><button data-tab="kuis">Kuis</button><button data-tab="proyek">Proyek</button><button data-tab="sumber">Sumber belajar</button>
+</nav>
+<main>
+<section id="home">
+<div class="grid">
+<div class="card"><div class="muted">Progres belajar</div><div class="big" id="percent">0%</div><div class="bar"><span id="progressbar"></span></div><small class="muted" id="doneText">0 dari 12 materi selesai</small></div>
+<div class="card"><div class="muted">Target belajar</div><div class="big">1–2 jam</div><div class="muted">Setiap hari, konsisten lebih penting daripada terburu-buru.</div></div>
+<div class="card"><div class="muted">Jalur belajar</div><div class="big">6 bulan</div><div class="muted">Dari HTML dasar hingga aplikasi database.</div></div>
+</div>
+<div class="card"><h2>Selamat datang!</h2><p>Mulailah dari materi pertama. Baca penjelasan, coba contoh kode, lalu tandai materi sebagai selesai. Progres tersimpan di browser perangkat ini.</p><button class="primary" onclick="showTab('materi')">Mulai belajar</button></div>
+<div class="card"><h2>Urutan belajar yang disarankan</h2><p>1. Dasar pemrograman → 2. HTML → 3. CSS → 4. JavaScript → 5. Git dan SQL → 6. PHP dan proyek akhir.</p></div>
+</section>
+<section id="roadmap" class="hide">
+<div class="card"><h2>Roadmap 6 bulan</h2><p class="muted">Belajar 1–2 jam per hari. Sesuaikan kecepatan dengan waktu luangmu.</p>
+<div class="lesson"><span class="pill">Bulan 1</span><h3>Dasar pemrograman dan HTML</h3><p>Memahami algoritma, variabel, struktur halaman, heading, paragraf, tautan, gambar, dan formulir.</p></div>
+<div class="lesson"><span class="pill">Bulan 2</span><h3>CSS dan desain responsif</h3><p>Mengatur warna, ukuran, jarak, layout, Flexbox, Grid, dan tampilan untuk HP.</p></div>
+<div class="lesson"><span class="pill">Bulan 3</span><h3>JavaScript dasar</h3><p>Variabel, kondisi, perulangan, fungsi, array, DOM, dan interaksi tombol.</p></div>
+<div class="lesson"><span class="pill">Bulan 4</span><h3>Git, GitHub, dan SQL</h3><p>Menyimpan riwayat kode, repository, tabel, query SELECT, INSERT, UPDATE, dan DELETE.</p></div>
+<div class="lesson"><span class="pill">Bulan 5</span><h3>PHP dan backend</h3><p>Menjalankan PHP, form, validasi, session, koneksi database, dan operasi CRUD.</p></div>
+<div class="lesson"><span class="pill">Bulan 6</span><h3>Proyek akhir dan portofolio</h3><p>Membuat aplikasi sederhana, menguji, memperbaiki, dan mempublikasikannya.</p></div>
+</div>
+</section>
+<section id="materi" class="hide">
+<div class="card"><h2>Materi belajar</h2><p class="muted">Pilih materi, pelajari, lalu tekan tombol selesai.</p><div id="lessons"></div></div>
+</section>
+<section id="kuis" class="hide">
+<div class="card"><h2>Kuis dasar HTML</h2><p>Pilih jawaban yang benar, kemudian periksa hasilnya.</p>
+<form id="quiz">
+<div class="question"><b>1. HTML digunakan untuk apa?</b><br><label><input type="radio" name="q1" value="a"> Mengatur struktur halaman web</label><br><label><input type="radio" name="q1" value="b"> Mengelola database</label></div>
+<div class="question"><b>2. Tag untuk judul utama adalah ...</b><br><label><input type="radio" name="q2" value="a"> &lt;p&gt;</label><br><label><input type="radio" name="q2" value="b"> &lt;h1&gt;</label></div>
+<div class="question"><b>3. Tag untuk paragraf adalah ...</b><br><label><input type="radio" name="q3" value="a"> &lt;p&gt;</label><br><label><input type="radio" name="q3" value="b"> &lt;img&gt;</label></div>
+<div class="question"><b>4. Atribut untuk tujuan tautan pada tag a adalah ...</b><br><label><input type="radio" name="q4" value="a"> src</label><br><label><input type="radio" name="q4" value="b"> href</label></div>
+<div class="question"><b>5. Bagian konten yang terlihat di halaman berada di dalam ...</b><br><label><input type="radio" name="q5" value="a"> &lt;body&gt;</label><br><label><input type="radio" name="q5" value="b"> &lt;head&gt;</label></div>
+<button class="primary" type="submit">Periksa jawaban</button></form><h3 id="result"></h3>
+</div></section>
+<section id="proyek" class="hide">
+<div class="card"><h2>Proyek latihan</h2><p>Tandai setiap proyek setelah selesai.</p><div id="projects"></div></div>
+<div class="card"><h3>Proyek pertama: halaman profil</h3><p>Buat file <b>index.html</b> dan tulis kode berikut.</p><pre class="code" id="sample">&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Profil Saya&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Halo, saya sedang belajar coding!&lt;/h1&gt;
+  &lt;p&gt;Ini website pertama saya.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre><button onclick="copySample()">Salin contoh kode</button><span id="copymsg" class="muted"></span></div>
+</section>
+<section id="sumber" class="hide">
+<div class="card"><h2>Sumber belajar berbahasa Indonesia</h2>
+<div class="lesson"><h3>Petani Kode</h3><p>Artikel dan tutorial pemrograman untuk pemula.</p><a href="https://www.petanikode.com/" target="_blank" rel="noopener">Buka Petani Kode ↗</a></div>
+<div class="lesson"><h3>Web Programming UNPAS</h3><p>Video belajar HTML, CSS, JavaScript, dan web development.</p><a href="https://www.youtube.com/@WebProgrammingUNPAS" target="_blank" rel="noopener">Buka kanal ↗</a></div>
+<div class="lesson"><h3>Kelas Terbuka</h3><p>Materi pemrograman dan konsep dasar komputer.</p><a href="https://www.youtube.com/@KelasTerbuka" target="_blank" rel="noopener">Buka kanal ↗</a></div>
+<div class="lesson"><h3>Dicoding</h3><p>Kelas dan jalur belajar teknologi.</p><a href="https://www.dicoding.com/academies" target="_blank" rel="noopener">Buka Dicoding ↗</a></div>
+<div class="lesson"><h3>Dokumentasi MDN</h3><p>Referensi HTML, CSS, dan JavaScript.</p><a href="https://developer.mozilla.org/id/" target="_blank" rel="noopener">Buka MDN ↗</a></div>
+</div></section>
+</main>
+<footer>Coding Academy • Belajar, praktik, dan berkembang.</footer>
+</div>
+<script>
+const data=[
+['Dasar pemrograman','Mengenal coding, algoritma, input, proses, output, variabel, tipe data, kondisi, dan perulangan.','Dasar'],
+['Mengenal HTML','HTML adalah bahasa markup untuk menyusun struktur halaman web. Dokumen HTML biasanya memiliki bagian head dan body.','HTML'],
+['Heading, paragraf, dan tautan','Gunakan h1 sampai h6 untuk judul, p untuk paragraf, dan a dengan atribut href untuk tautan.','HTML'],
+['Gambar dan daftar','Tag img menampilkan gambar dengan atribut src dan alt. Gunakan ul/ol serta li untuk daftar.','HTML'],
+['Formulir HTML','Gunakan form, label, input, textarea, dan button untuk menerima data dari pengguna.','HTML'],
+['CSS dasar','CSS mengatur tampilan halaman. Hubungkan file CSS dengan tag link di bagian head.','CSS'],
+['Layout responsif','Pelajari box model, Flexbox, Grid, dan media query agar halaman nyaman di HP maupun laptop.','CSS'],
+['JavaScript dasar','JavaScript membuat halaman interaktif. Pelajari let, const, string, number, boolean, dan operator.','JavaScript'],
+['Kondisi, perulangan, dan fungsi','Gunakan if/else untuk keputusan, for/while untuk pengulangan, dan function untuk mengelompokkan instruksi.','JavaScript'],
+['DOM dan event','DOM memungkinkan JavaScript mengubah isi halaman. Event seperti click merespons tindakan pengguna.','JavaScript'],
+['Git, GitHub, dan SQL','Git mencatat perubahan kode. GitHub menyimpan repository online. SQL digunakan untuk mengelola data relasional.','Tools'],
+['PHP dan database','PHP berjalan di server. Pelajari variabel, form, validasi, session, lalu koneksi database MySQL.','Backend']
+];
+const projects=['Membuat halaman profil pribadi','Membuat halaman organisasi sederhana','Membuat website responsif','Membuat kalkulator sederhana','Membuat aplikasi daftar tugas','Membuat aplikasi data sederhana dengan database'];
+let completed=JSON.parse(localStorage.getItem('ca_done')||'[]'), projectDone=JSON.parse(localStorage.getItem('ca_projects')||'[]');
+function save(){localStorage.setItem('ca_done',JSON.stringify(completed));localStorage.setItem('ca_projects',JSON.stringify(projectDone));render()}
+function render(){
+document.getElementById('lessons').innerHTML=data.map((d,i)=>`<div class="lesson"><span class="pill">${d[2]}</span><h3>${i+1}. ${d[0]}</h3><p>${d[1]}</p>${i===1?'<pre class="code">&lt;!DOCTYPE html&gt;\n&lt;html lang="id"&gt;\n&lt;head&gt;&lt;title&gt;Website Saya&lt;/title&gt;&lt;/head&gt;\n&lt;body&gt;\n  &lt;h1&gt;Halo Dunia!&lt;/h1&gt;\n  &lt;p&gt;Saya belajar HTML.&lt;/p&gt;\n&lt;/body&gt;\n&lt;/html&gt;</pre>':''}<button class="${completed.includes(i)?'primary':''}" onclick="toggleLesson(${i})">${completed.includes(i)?'✓ Selesai':'Tandai selesai'}</button></div>`).join('');
+document.getElementById('projects').innerHTML=projects.map((p,i)=>`<div class="lesson"><label><input type="checkbox" ${projectDone.includes(i)?'checked':''} onchange="toggleProject(${i})"> ${p}</label></div>`).join('');
+let n=completed.length, pct=Math.round(n/data.length*100);document.getElementById('percent').textContent=pct+'%';document.getElementById('progressbar').style.width=pct+'%';document.getElementById('doneText').textContent=n+' dari '+data.length+' materi selesai';
+}
+function toggleLesson(i){completed=completed.includes(i)?completed.filter(x=>x!==i):[...completed,i];save()}
+function toggleProject(i){projectDone=projectDone.includes(i)?projectDone.filter(x=>x!==i):[...projectDone,i];save()}
+function showTab(id){document.querySelectorAll('main section').forEach(s=>s.classList.toggle('hide',s.id!==id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.getElementById('quiz').addEventListener('submit',e=>{e.preventDefault();let key={q1:'a',q2:'b',q3:'a',q4:'b',q5:'a'},score=0;for(let k in key){if(new FormData(e.target).get(k)===key[k])score++}document.getElementById('result').textContent=`Nilai kamu: ${score*20}/100 (${score} dari 5 benar).`;});
+function copySample(){let t=document.getElementById('sample').textContent;navigator.clipboard?.writeText(t).then(()=>document.getElementById('copymsg').textContent=' Kode tersalin!').catch(()=>document.getElementById('copymsg').textContent=' Tekan lama kode untuk menyalin.')}
+render();
+</script>
+</body></html>
